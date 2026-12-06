@@ -1,0 +1,7 @@
+uplink_bytes,server_operation,overall_mean,overall_sd,head_mean,head_sd,middle_mean,middle_sd,tail_mean,tail_sd
+0 B,No correction,50.69,0.38,,,,
+0 B,Scale-only correction,56.73,0.47,67.03,0.26,,
+1405 B,ASC scalar-4bit,62.44,0.71,68.11,0.24,57.87,0.00
+1485 B,CCVR scalar-4bit,61.87,0.85,66.92,0.45,57.50,0.66
+10480 B,CCVR scalar-32bit,61.88,0.92,66.96,0.47,57.58,0.74
+1326280 B,CCVR full-32bit,62.56,0.68,69.04,0.45,58.24,0.83

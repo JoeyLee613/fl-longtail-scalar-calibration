@@ -1,0 +1,5 @@
+dataset,granularity,overall_mean,overall_sd,head_mean,head_sd,middle_mean,middle_sd,tail_mean,tail_sd,uplink_bytes
+CIFAR-10,diagonal,53.76,0.89,59.00,1.73,48.40,2.04,48.72,1.59,2685
+CIFAR-10,scalar,52.70,0.99,54.78,1.08,50.03,1.20,51.52,1.14,1405
+CIFAR-100,diagonal,29.31,0.36,40.01,0.86,25.04,0.66,8.97,0.72,26850
+CIFAR-100,scalar,29.00,0.69,39.85,0.79,24.59,0.97,8.48,0.34,14050

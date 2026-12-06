@@ -1,0 +1,6 @@
+setting,method,overall_mean,overall_sd,head_mean,head_sd,middle_mean,middle_sd,tail_mean,tail_sd,uplink_bytes
+"IF=50, $\alpha=0.1$",FedAvg,52.53,0.51,73.24,0.75,45.26,1.16,11.67,2.64,
+"IF=50, $\alpha=0.1$",CCVR full-32bit,62.67,0.83,66.98,0.48,59.94,0.38,56.00,4.60,1326280
+"IF=50, $\alpha=0.1$",ASC scalar-4bit,62.22,0.50,64.97,1.90,58.02,0.49,61.63,1.50,1405
+"IF=100, $\alpha=0.5$",CCVR full-32bit,60.79,0.54,70.75,0.27,53.20,1.23,47.27,1.31,1326280
+"IF=100, $\alpha=0.5$",ASC scalar-4bit,62.06,0.52,70.91,0.15,52.84,0.38,53.77,3.22,1405

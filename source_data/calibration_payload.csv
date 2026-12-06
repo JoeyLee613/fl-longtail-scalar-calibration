@@ -1,0 +1,7 @@
+configuration,cifar10_bytes,cifar100_bytes
+ASC scalar-4bit,1405,14050
+ASC diagonal-4bit,2685,26850
+CCVR scalar-4bit,1485,14850
+CCVR diagonal-4bit,2760,27600
+CCVR full-4bit,165960,1659600
+CCVR full-32bit,1326280,13262800

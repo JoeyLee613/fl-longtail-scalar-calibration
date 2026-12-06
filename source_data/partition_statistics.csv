@@ -1,0 +1,6 @@
+dataset,clients,classes,train_samples,largest_class,smallest_class,measured_imbalance_factor,mean_clients_with_tail_class,median_tail_class_count
+Cifar10-IF100-alpha0.1-global-NC10,10,10,11165,4507,50,90.14,4.5,2
+Cifar10-IF100-alpha0.5-global-NC10,10,10,11164,4480,43,104.19,6.5,5
+Cifar10-IF100-alpha0.5-global-NC20,20,10,11160,4509,48,93.94,14.5,3
+Cifar10-IF50-alpha0.1-global-NC10,10,10,12597,4470,85,52.59,3.5,23
+Cifar100-IF100-alpha0.1-global-NC10,10,100,9801,452,3,150.67,2.35,2

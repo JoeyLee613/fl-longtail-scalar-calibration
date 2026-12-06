@@ -1,0 +1,7 @@
+Dataset,Group,Median $n_k$,$\eta_{\mathrm{diag}}$ global,$\eta_{\mathrm{scalar}}$ global,$\eta_{\mathrm{diag}}$ client,$\eta_{\mathrm{scalar}}$ client
+CIFAR-10,head,58.0,0.7470,0.9297,0.7972,0.9490
+CIFAR-10,middle,33.0,0.7204,0.9277,0.8299,0.9630
+CIFAR-10,tail,1.8,0.7777,0.9572,0.8659,0.9796
+CIFAR-100,head,10.8,0.7146,0.9005,0.8278,0.9515
+CIFAR-100,middle,3.0,0.8306,0.9558,0.8804,0.9751
+CIFAR-100,tail,2.0,0.8975,0.9845,0.9160,0.9895

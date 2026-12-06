@@ -1,0 +1,17 @@
+run_key,algorithm,seed,status,start,end,duration_s,overall,head,mid,tail,run_dir
+asc_matched_s10,ASC,10,ok,2026-12-03 15:37:18,2026-12-03 16:26:19,2941,0.6219,0.6798,0.562333,0.5665,asc_matched_s10
+asc_matched_s7,ASC,7,ok,2026-12-02 19:17:12,2026-12-02 20:07:15,3003,0.6325,0.6814,0.578667,0.591,asc_matched_s7
+asc_matched_s8,ASC,8,ok,2026-12-02 20:07:16,2026-12-02 20:53:59,2803,0.6211,0.6786,0.578667,0.541,asc_matched_s8
+asc_matched_s9,ASC,9,ok,2026-12-02 20:54:00,2026-12-02 21:40:41,2801,0.6195,0.6834,0.578667,0.521,asc_matched_s9
+asc_scalar_s7,ASC,7,ok,,,,0.6038,0.6484,0.552333,0.5695,asc_scalar_s7
+asc_scalar_s8,ASC,8,ok,,,,0.6018,0.6358,0.570333,0.564,asc_scalar_s8
+asc_scalar_s9,ASC,9,ok,,,,0.5887,0.649,0.542333,0.5075,asc_scalar_s9
+ccvr_full_s7,CCVR,7,ok,,,,0.6221,0.6854,0.589667,0.5125,ccvr_full_s7
+ccvr_full_s8,CCVR,8,ok,,,,0.6335,0.694,0.573333,0.5725,ccvr_full_s8
+ccvr_full_s9,CCVR,9,ok,,,,0.6213,0.6918,0.584333,0.5005,ccvr_full_s9
+ccvr_scalar_bits4_s7,CCVR,7,ok,2026-12-03 13:16:13,2026-12-03 14:04:38,2905,0.6137,0.6744,0.567667,0.531,ccvr_scalar_bits4_s7
+ccvr_scalar_bits4_s8,CCVR,8,ok,2026-12-03 14:04:39,2026-12-03 14:51:01,2781,0.6286,0.6664,0.580333,0.6065,ccvr_scalar_bits4_s8
+ccvr_scalar_bits4_s9,CCVR,9,ok,2026-12-03 14:51:02,2026-12-03 15:37:07,2764,0.6139,0.6668,0.577,0.537,ccvr_scalar_bits4_s9
+ccvr_scalar_s7,CCVR,7,ok,,,,0.6135,0.675,0.567667,0.5285,ccvr_scalar_s7
+ccvr_scalar_s8,CCVR,8,ok,,,,0.6294,0.6664,0.582,0.608,ccvr_scalar_s8
+ccvr_scalar_s9,CCVR,9,ok,,,,0.6135,0.6674,0.577667,0.5325,ccvr_scalar_s9

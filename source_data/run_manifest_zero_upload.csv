@@ -1,0 +1,4 @@
+run_key,algorithm,seed,status,start,end,duration_s,overall,head,mid,tail,best_sigma,best_overall,run_dir
+zero_upload_s7,ASC,7,ok,2026-12-03 10:14:38,2026-12-03 11:06:13,3095,0.5092,0.7406,0.393,0.105,1.0,0.5727,zero_upload_s7
+zero_upload_s8,ASC,8,ok,2026-12-03 11:06:15,2026-12-03 12:05:18,3543,0.509,0.7482,0.369333,0.1205,1.0,0.5652,zero_upload_s8
+zero_upload_s9,ASC,9,ok,2026-12-03 12:05:20,2026-12-03 12:57:50,3149,0.5025,0.7296,0.398667,0.0905,1.0,0.5654,zero_upload_s9
